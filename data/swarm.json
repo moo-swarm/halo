@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-01T05:39:09Z",
+  "updated_at": "2026-12-01T06:39:10Z",
   "refresh_interval": 3600,
   "projects": [
     {
@@ -135,27 +135,27 @@
       "name": "brain-routine-pull",
       "schedule_human": "every 30m",
       "schedule": 1800000,
-      "last_run": "2026-12-01T05:39:03Z",
+      "last_run": "2026-12-01T06:39:04Z",
       "status": "fail",
-      "next_run": "2026-12-01T06:39:04Z",
-      "consecutive_errors": 559
+      "next_run": "2026-12-01T07:39:05Z",
+      "consecutive_errors": 560
     },
     {
       "name": "halo-hourly-export",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-01T04:39:06Z",
+      "last_run": "2026-12-01T05:39:08Z",
       "status": "ok",
-      "next_run": "2026-12-01T05:39:06Z",
+      "next_run": "2026-12-01T06:39:08Z",
       "consecutive_errors": 0
     },
     {
       "name": "pipeline-state-monitor",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-01T05:39:06Z",
+      "last_run": "2026-12-01T06:39:06Z",
       "status": "ok",
-      "next_run": "2026-12-01T06:39:06Z",
+      "next_run": "2026-12-01T07:39:06Z",
       "consecutive_errors": 0
     },
     {
@@ -423,7 +423,7 @@
       "name": "moo",
       "emoji": "\ud83d\udc02",
       "role": "Orchestrator",
-      "last_active": "2026-12-01T05:21:46Z",
+      "last_active": "2026-12-01T06:22:04Z",
       "sessions_24h": 4,
       "status": "active",
       "tokens_24h": null,
@@ -492,12 +492,12 @@
     "pipeline_owner_agent": "cmok"
   },
   "sections_updated_at": {
-    "issues": "2026-12-01T05:39:09Z",
-    "prs": "2026-12-01T05:39:09Z",
-    "projects": "2026-12-01T05:39:09Z",
-    "pipeline": "2026-12-01T05:39:09Z",
-    "cron_jobs": "2026-12-01T05:39:09Z",
-    "agents": "2026-12-01T05:39:09Z"
+    "issues": "2026-12-01T06:39:10Z",
+    "prs": "2026-12-01T06:39:10Z",
+    "projects": "2026-12-01T06:39:10Z",
+    "pipeline": "2026-12-01T06:39:10Z",
+    "cron_jobs": "2026-12-01T06:39:10Z",
+    "agents": "2026-12-01T06:39:10Z"
   },
   "source_errors": {}
 }
