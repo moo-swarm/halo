@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-03T01:40:13Z",
+  "updated_at": "2026-12-03T02:41:34Z",
   "refresh_interval": 3600,
   "projects": [
     {
@@ -144,18 +144,18 @@
       "name": "halo-hourly-export",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-03T00:40:06Z",
+      "last_run": "2026-12-03T01:40:08Z",
       "status": "ok",
-      "next_run": "2026-12-03T01:40:06Z",
+      "next_run": "2026-12-03T02:40:08Z",
       "consecutive_errors": 0
     },
     {
       "name": "pipeline-state-monitor",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-03T00:40:06Z",
+      "last_run": "2026-12-03T01:40:08Z",
       "status": "ok",
-      "next_run": "2026-12-03T01:40:06Z",
+      "next_run": "2026-12-03T02:40:08Z",
       "consecutive_errors": 0
     },
     {
@@ -423,7 +423,7 @@
       "name": "moo",
       "emoji": "\ud83d\udc02",
       "role": "Orchestrator",
-      "last_active": "2026-12-03T01:26:27Z",
+      "last_active": "2026-12-03T02:26:18Z",
       "sessions_24h": 4,
       "status": "active",
       "tokens_24h": null,
@@ -494,10 +494,19 @@
   "sections_updated_at": {
     "issues": "2026-12-03T01:40:13Z",
     "prs": "2026-12-03T01:40:13Z",
-    "projects": "2026-12-03T01:40:13Z",
-    "pipeline": "2026-12-03T01:40:13Z",
-    "cron_jobs": "2026-12-03T01:40:13Z",
-    "agents": "2026-12-03T01:40:13Z"
+    "projects": "2026-12-03T02:41:34Z",
+    "pipeline": "2026-12-03T02:41:34Z",
+    "cron_jobs": "2026-12-03T02:41:34Z",
+    "agents": "2026-12-03T02:41:34Z"
   },
-  "source_errors": {}
+  "source_errors": {
+    "issues": {
+      "error": "gh api open issues fetch failed for brain-runtime",
+      "at": "2026-12-03T02:41:34Z"
+    },
+    "prs": {
+      "error": "prs unavailable: issues/prs fetch failed earlier this run",
+      "at": "2026-12-03T02:41:34Z"
+    }
+  }
 }
