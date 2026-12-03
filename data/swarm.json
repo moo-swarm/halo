@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-03T06:43:03Z",
+  "updated_at": "2026-12-03T07:42:53Z",
   "refresh_interval": 3600,
   "projects": [
     {
@@ -135,27 +135,27 @@
       "name": "brain-routine-pull",
       "schedule_human": "every 30m",
       "schedule": 1800000,
-      "last_run": "2026-12-03T05:46:27Z",
+      "last_run": "2026-12-03T06:48:07Z",
       "status": "fail",
-      "next_run": "2026-12-03T06:46:52Z",
-      "consecutive_errors": 607
+      "next_run": "2026-12-03T07:48:25Z",
+      "consecutive_errors": 608
     },
     {
       "name": "halo-hourly-export",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-03T05:42:12Z",
+      "last_run": "2026-12-03T06:42:51Z",
       "status": "ok",
-      "next_run": "2026-12-03T06:42:12Z",
+      "next_run": "2026-12-03T07:42:51Z",
       "consecutive_errors": 0
     },
     {
       "name": "pipeline-state-monitor",
       "schedule_human": "every 1h",
       "schedule": 3600000,
-      "last_run": "2026-12-03T06:41:51Z",
+      "last_run": "2026-12-03T07:41:51Z",
       "status": "ok",
-      "next_run": "2026-12-03T07:41:51Z",
+      "next_run": "2026-12-03T08:41:51Z",
       "consecutive_errors": 0
     },
     {
@@ -423,8 +423,8 @@
       "name": "moo",
       "emoji": "\ud83d\udc02",
       "role": "Orchestrator",
-      "last_active": "2026-12-03T06:43:34Z",
-      "sessions_24h": 6,
+      "last_active": "2026-12-03T07:34:23Z",
+      "sessions_24h": 4,
       "status": "active",
       "tokens_24h": null,
       "budget_daily": {
@@ -492,21 +492,12 @@
     "pipeline_owner_agent": "cmok"
   },
   "sections_updated_at": {
-    "issues": "2026-12-03T05:42:22Z",
-    "prs": "2026-12-03T05:42:22Z",
-    "projects": "2026-12-03T06:43:03Z",
-    "pipeline": "2026-12-03T06:43:03Z",
-    "cron_jobs": "2026-12-03T06:43:03Z",
-    "agents": "2026-12-03T06:43:03Z"
+    "issues": "2026-12-03T07:42:53Z",
+    "prs": "2026-12-03T07:42:53Z",
+    "projects": "2026-12-03T07:42:53Z",
+    "pipeline": "2026-12-03T07:42:53Z",
+    "cron_jobs": "2026-12-03T07:42:53Z",
+    "agents": "2026-12-03T07:42:53Z"
   },
-  "source_errors": {
-    "issues": {
-      "error": "gh api open issues fetch failed for halo",
-      "at": "2026-12-03T06:43:03Z"
-    },
-    "prs": {
-      "error": "prs unavailable: issues/prs fetch failed earlier this run",
-      "at": "2026-12-03T06:43:03Z"
-    }
-  }
+  "source_errors": {}
 }
